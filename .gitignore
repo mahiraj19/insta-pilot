@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/*.lock
+data/preview.jpg
+data/local-history.json
+.tmp/
